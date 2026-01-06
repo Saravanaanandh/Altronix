@@ -268,7 +268,7 @@ const HomePage = () => {
       image: round,
       handler: function (response) {
 
-          fetch(APPURL, {
+          fetch(process.env.APPURL, {
             method: "POST", 
             body: JSON.stringify({
               name: participant.name,

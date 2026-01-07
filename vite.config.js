@@ -9,6 +9,7 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
+  base: "./",
   //  server: {
   //   host: '127.0.0.1',   // force IPv4 (fixes ::1 error)
   //   port: 3000,          // safe port

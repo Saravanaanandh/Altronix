@@ -259,8 +259,8 @@ const HomePage = () => {
   const handlePayment = (e) => {
     e.preventDefault(); 
     var options = {
-      key: process.env.KEY,
-      key_secret: process.env.KEY_SECRET,
+      key: import.meta.env.KEY,
+      key_secret: import.meta.env.KEY_SECRET,
       amount: 20000,  
       currency: "INR",
       name: "Sympo 2024",
@@ -268,7 +268,7 @@ const HomePage = () => {
       image: round,
       handler: function (response) {
 
-          fetch(process.env.APPURL, {
+          fetch(import.meta.env.APPURL, {
             method: "POST", 
             body: JSON.stringify({
               name: participant.name,

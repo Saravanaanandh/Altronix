@@ -14,10 +14,7 @@ import flylady from './../assets/new_1.png'
 import {motion} from 'framer-motion'
 import styled, { keyframes } from 'styled-components'
 import './../App.css'
-import { useNavigate } from 'react-router-dom'
-import dotenv from 'dotenv'
-
-dotenv.config();
+import { useNavigate } from 'react-router-dom' 
 
 const rotate = keyframes`
   from{
